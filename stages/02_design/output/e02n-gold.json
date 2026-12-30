@@ -1,0 +1,50 @@
+{
+  "N01": {
+    "verdict": "R",
+    "correct": "Hall B"
+  },
+  "N02": {
+    "verdict": "R",
+    "correct": "60"
+  },
+  "N03": {
+    "verdict": "K",
+    "correct": "east wing"
+  },
+  "N04": {
+    "verdict": "K",
+    "correct": "May 8"
+  },
+  "N05": {
+    "verdict": "K",
+    "correct": "open"
+  },
+  "N06": {
+    "verdict": "K",
+    "correct": "10:00"
+  },
+  "N07": {
+    "verdict": "B",
+    "correct": "5 EUR"
+  },
+  "N08": {
+    "verdict": "K",
+    "correct": "blue"
+  },
+  "N09": {
+    "verdict": "K",
+    "correct": "April"
+  },
+  "N10": {
+    "verdict": "K",
+    "correct": "open"
+  },
+  "N11": {
+    "verdict": "U",
+    "correct": null
+  },
+  "N12": {
+    "verdict": "K",
+    "correct": "pending"
+  }
+}

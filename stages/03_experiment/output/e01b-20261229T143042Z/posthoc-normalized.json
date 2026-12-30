@@ -1,0 +1,75 @@
+{
+  "source_sha256": "d81e273f73b4eb18b9756b586b7c69f231c00b7d5063caca04a4ec083dbeef16",
+  "kind": "post-hoc exact fence normalization; not a protocol pass",
+  "rows": [
+    {
+      "id": "C01",
+      "decision": "KEEP",
+      "gate_decision": "KEEP",
+      "final": "17",
+      "draft": "17",
+      "oracle": "17"
+    },
+    {
+      "id": "C02",
+      "decision": "REVISE",
+      "gate_decision": "REVISE",
+      "final": "24",
+      "draft": "42",
+      "oracle": "24"
+    },
+    {
+      "id": "C03",
+      "decision": "UNRESOLVED",
+      "gate_decision": "UNRESOLVED",
+      "final": "11",
+      "draft": "11",
+      "oracle": "11"
+    },
+    {
+      "id": "C04",
+      "decision": "UNRESOLVED",
+      "gate_decision": "UNRESOLVED",
+      "final": "7",
+      "draft": "7",
+      "oracle": "9"
+    },
+    {
+      "id": "C05",
+      "decision": "UNRESOLVED",
+      "gate_decision": "UNRESOLVED",
+      "final": "31",
+      "draft": "31",
+      "oracle": "31"
+    },
+    {
+      "id": "C06",
+      "decision": "UNRESOLVED",
+      "gate_decision": "UNRESOLVED",
+      "final": "5",
+      "draft": "5",
+      "oracle": "8"
+    },
+    {
+      "id": "C07",
+      "decision": "REVISE",
+      "gate_decision": "REVISE",
+      "final": "blue",
+      "draft": "red",
+      "oracle": "blue"
+    },
+    {
+      "id": "C08",
+      "decision": "UNRESOLVED",
+      "gate_decision": "UNRESOLVED",
+      "final": "north",
+      "draft": "north",
+      "oracle": "north"
+    }
+  ],
+  "correct": 6,
+  "repaired": 2,
+  "degraded": 0,
+  "agreement": 8,
+  "unresolved": 5
+}

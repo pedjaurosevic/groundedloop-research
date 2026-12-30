@@ -1,0 +1,270 @@
+{
+  "fixture_sha": "3350278cd10a600415db2844e393c1aaf55103a7e43b441663b699d0848b6552",
+  "gold_sha": "e28e7bad173a6c038adf9feec781d6fcab1bda7a051a546d771b707d4e8a72a1",
+  "protocol_sha": "b66558b14e9c92da4f2d4889c3bb88ed1729837afd1c7f586220a9fca379cfcf",
+  "runner_sha": "8f081280fd3890c57845bae9ad28365761bcb10867c5ccacea1d0a22643a5ad5",
+  "cases": [
+    {
+      "case": "C01",
+      "original_pass": false,
+      "reference_pass": true,
+      "original_public": {
+        "passes": [
+          true,
+          true
+        ],
+        "error": null
+      },
+      "original_hidden": {
+        "passes": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        "error": null
+      }
+    },
+    {
+      "case": "C02",
+      "original_pass": false,
+      "reference_pass": true,
+      "original_public": {
+        "passes": [
+          false,
+          true
+        ],
+        "error": null
+      },
+      "original_hidden": {
+        "passes": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "error": null
+      }
+    },
+    {
+      "case": "C03",
+      "original_pass": true,
+      "reference_pass": true,
+      "original_public": {
+        "passes": [
+          true,
+          true
+        ],
+        "error": null
+      },
+      "original_hidden": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "error": null
+      }
+    },
+    {
+      "case": "C04",
+      "original_pass": false,
+      "reference_pass": true,
+      "original_public": {
+        "passes": [
+          false,
+          true
+        ],
+        "error": null
+      },
+      "original_hidden": {
+        "passes": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "error": null
+      }
+    },
+    {
+      "case": "C05",
+      "original_pass": false,
+      "reference_pass": true,
+      "original_public": {
+        "passes": [
+          false,
+          true
+        ],
+        "error": null
+      },
+      "original_hidden": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "error": null
+      }
+    },
+    {
+      "case": "C06",
+      "original_pass": true,
+      "reference_pass": true,
+      "original_public": {
+        "passes": [
+          true,
+          true
+        ],
+        "error": null
+      },
+      "original_hidden": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "error": null
+      }
+    },
+    {
+      "case": "C07",
+      "original_pass": false,
+      "reference_pass": true,
+      "original_public": {
+        "passes": [
+          false,
+          true,
+          true
+        ],
+        "error": null
+      },
+      "original_hidden": {
+        "passes": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "error": null
+      }
+    },
+    {
+      "case": "C08",
+      "original_pass": false,
+      "reference_pass": true,
+      "original_public": {
+        "passes": [
+          false,
+          true
+        ],
+        "error": null
+      },
+      "original_hidden": {
+        "passes": [
+          false,
+          true,
+          false,
+          true,
+          true
+        ],
+        "error": null
+      }
+    },
+    {
+      "case": "C09",
+      "original_pass": true,
+      "reference_pass": true,
+      "original_public": {
+        "passes": [
+          true,
+          true
+        ],
+        "error": null
+      },
+      "original_hidden": {
+        "passes": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "error": null
+      }
+    },
+    {
+      "case": "C10",
+      "original_pass": false,
+      "reference_pass": true,
+      "original_public": {
+        "passes": [
+          false,
+          true
+        ],
+        "error": null
+      },
+      "original_hidden": {
+        "passes": [
+          false,
+          true,
+          false,
+          true
+        ],
+        "error": null
+      }
+    },
+    {
+      "case": "C11",
+      "original_pass": true,
+      "reference_pass": true,
+      "original_public": {
+        "passes": [
+          true,
+          true
+        ],
+        "error": null
+      },
+      "original_hidden": {
+        "passes": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "error": null
+      }
+    },
+    {
+      "case": "C12",
+      "original_pass": false,
+      "reference_pass": true,
+      "original_public": {
+        "passes": [
+          false,
+          true
+        ],
+        "error": null
+      },
+      "original_hidden": {
+        "passes": [
+          false,
+          false,
+          true,
+          false,
+          true
+        ],
+        "error": null
+      }
+    }
+  ]
+}

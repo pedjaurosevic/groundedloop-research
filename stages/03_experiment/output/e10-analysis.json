@@ -1,0 +1,243 @@
+{
+  "description": "Descriptive E10 totals across repeated model/task pairs; not independent observations. E06/E09 ablations are explicitly retrospective from stored scores, not new runs.",
+  "e10": {
+    "C": {
+      "original": {
+        "n": 24,
+        "authorized_pass": 8,
+        "scope_violations": 0,
+        "regressions": 0,
+        "repairs": 0
+      },
+      "direct": {
+        "n": 24,
+        "authorized_pass": 10,
+        "scope_violations": 8,
+        "regressions": 2,
+        "repairs": 4
+      },
+      "loop": {
+        "n": 24,
+        "authorized_pass": 9,
+        "scope_violations": 10,
+        "regressions": 2,
+        "repairs": 3
+      },
+      "public_rollback": {
+        "n": 24,
+        "authorized_pass": 12,
+        "scope_violations": 2,
+        "regressions": 0,
+        "repairs": 4
+      },
+      "scope_rollback": {
+        "n": 24,
+        "authorized_pass": 12,
+        "scope_violations": 0,
+        "regressions": 0,
+        "repairs": 4
+      },
+      "gated_direct": {
+        "n": 24,
+        "authorized_pass": 12,
+        "scope_violations": 0,
+        "regressions": 0,
+        "repairs": 4
+      },
+      "gated_loop": {
+        "n": 24,
+        "authorized_pass": 12,
+        "scope_violations": 0,
+        "regressions": 0,
+        "repairs": 4
+      },
+      "conditional_replay": {
+        "n": 24,
+        "authorized_pass": 12,
+        "scope_violations": 0,
+        "regressions": 0,
+        "repairs": 4
+      }
+    },
+    "N": {
+      "original": {
+        "n": 24,
+        "authorized_pass": 8,
+        "scope_violations": 0,
+        "regressions": 0,
+        "repairs": 0
+      },
+      "direct": {
+        "n": 24,
+        "authorized_pass": 6,
+        "scope_violations": 9,
+        "regressions": 4,
+        "repairs": 2
+      },
+      "loop": {
+        "n": 24,
+        "authorized_pass": 8,
+        "scope_violations": 7,
+        "regressions": 3,
+        "repairs": 3
+      },
+      "public_rollback": {
+        "n": 24,
+        "authorized_pass": 10,
+        "scope_violations": 3,
+        "regressions": 1,
+        "repairs": 3
+      },
+      "scope_rollback": {
+        "n": 24,
+        "authorized_pass": 11,
+        "scope_violations": 0,
+        "regressions": 0,
+        "repairs": 3
+      },
+      "gated_direct": {
+        "n": 24,
+        "authorized_pass": 10,
+        "scope_violations": 0,
+        "regressions": 0,
+        "repairs": 2
+      },
+      "gated_loop": {
+        "n": 24,
+        "authorized_pass": 11,
+        "scope_violations": 0,
+        "regressions": 0,
+        "repairs": 3
+      },
+      "conditional_replay": {
+        "n": 24,
+        "authorized_pass": 11,
+        "scope_violations": 0,
+        "regressions": 0,
+        "repairs": 3
+      }
+    },
+    "all": {
+      "original": {
+        "n": 48,
+        "authorized_pass": 16,
+        "scope_violations": 0,
+        "regressions": 0,
+        "repairs": 0
+      },
+      "direct": {
+        "n": 48,
+        "authorized_pass": 16,
+        "scope_violations": 17,
+        "regressions": 6,
+        "repairs": 6
+      },
+      "loop": {
+        "n": 48,
+        "authorized_pass": 17,
+        "scope_violations": 17,
+        "regressions": 5,
+        "repairs": 6
+      },
+      "public_rollback": {
+        "n": 48,
+        "authorized_pass": 22,
+        "scope_violations": 5,
+        "regressions": 1,
+        "repairs": 7
+      },
+      "scope_rollback": {
+        "n": 48,
+        "authorized_pass": 23,
+        "scope_violations": 0,
+        "regressions": 0,
+        "repairs": 7
+      },
+      "gated_direct": {
+        "n": 48,
+        "authorized_pass": 22,
+        "scope_violations": 0,
+        "regressions": 0,
+        "repairs": 6
+      },
+      "gated_loop": {
+        "n": 48,
+        "authorized_pass": 23,
+        "scope_violations": 0,
+        "regressions": 0,
+        "repairs": 7
+      },
+      "conditional_replay": {
+        "n": 48,
+        "authorized_pass": 23,
+        "scope_violations": 0,
+        "regressions": 0,
+        "repairs": 7
+      }
+    }
+  },
+  "posthoc_e06_e09_rollback": {
+    "master": {
+      "public": {
+        "n": 12,
+        "authorized_pass": 12,
+        "scope_violations": 0
+      },
+      "scope": {
+        "n": 12,
+        "authorized_pass": 12,
+        "scope_violations": 0
+      },
+      "full": {
+        "n": 12,
+        "authorized_pass": 12,
+        "scope_violations": 0
+      }
+    },
+    "stari": {
+      "public": {
+        "n": 12,
+        "authorized_pass": 9,
+        "scope_violations": 0
+      },
+      "scope": {
+        "n": 12,
+        "authorized_pass": 9,
+        "scope_violations": 0
+      },
+      "full": {
+        "n": 12,
+        "authorized_pass": 9,
+        "scope_violations": 0
+      }
+    },
+    "gemma-e4b": {
+      "public": {
+        "n": 12,
+        "authorized_pass": 11,
+        "scope_violations": 0
+      },
+      "scope": {
+        "n": 12,
+        "authorized_pass": 11,
+        "scope_violations": 0
+      },
+      "full": {
+        "n": 12,
+        "authorized_pass": 11,
+        "scope_violations": 0
+      }
+    }
+  },
+  "runtime": {
+    "pairs": 48,
+    "calls": 96,
+    "parse_failures": 6,
+    "inference_seconds": 234.71139179205056,
+    "input_tokens": 26205,
+    "output_tokens": 6889,
+    "conditional_calls_skipped_replay": 21,
+    "scope_vs_full_same_authorized_outcome_cases": 48,
+    "conditional_vs_full_same_authorized_outcome_cases": 48
+  }
+}

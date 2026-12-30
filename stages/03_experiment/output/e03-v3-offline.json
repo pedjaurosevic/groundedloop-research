@@ -1,0 +1,133 @@
+{
+  "timestamp": "2026-12-29T15:30:40.977016+00:00",
+  "checks": [
+    "verified repair",
+    "unrelated preserved",
+    "restart reconstructs state and head",
+    "model identity changes but claims do not",
+    "withdrawal invalidates support, not value",
+    "withdrawn source cannot certify",
+    "citation-only re-grounding",
+    "stale patch precondition",
+    "out-of-scope correction",
+    "untrusted observation cannot certify",
+    "unsupported value rejected",
+    "newer revision invalidates old support",
+    "stale source rejected",
+    "conflict rejected",
+    "resolved conflict supports repair",
+    "late same-revision contradiction invalidates verified claim",
+    "late conflict blocks re-verification",
+    "withdraw latest does not revive older source",
+    "newer already-withdrawn revision invalidates older confirmation",
+    "already-withdrawn latest revision prevents stale fallback",
+    "tampered record rejected",
+    "truncated record rejected",
+    "full history replayable"
+  ],
+  "passed": 23,
+  "events": 22,
+  "head": "8a93d926286ed48a523ca8e329f43a7c79c0218754defb32f8f1724478864d61",
+  "final_state": {
+    "claims": {
+      "time": {
+        "value": "09:00",
+        "citation": null,
+        "status": "UNVERIFIED"
+      },
+      "venue": {
+        "value": "Hall J",
+        "citation": "j",
+        "status": "VERIFIED"
+      }
+    },
+    "sources": {
+      "a": {
+        "active": false,
+        "authority": "official",
+        "claim": "venue",
+        "id": "a",
+        "revision": 2,
+        "value": "Hall B"
+      },
+      "b": {
+        "active": true,
+        "authority": "official",
+        "claim": "venue",
+        "id": "b",
+        "revision": 3,
+        "value": "Hall B"
+      },
+      "c": {
+        "active": true,
+        "authority": "official",
+        "claim": "time",
+        "id": "c",
+        "revision": 3,
+        "value": "10:00"
+      },
+      "u": {
+        "active": true,
+        "authority": "unverified",
+        "claim": "venue",
+        "id": "u",
+        "revision": 4,
+        "value": "Hall C"
+      },
+      "d": {
+        "active": false,
+        "authority": "official",
+        "claim": "venue",
+        "id": "d",
+        "revision": 4,
+        "value": "Hall D"
+      },
+      "e": {
+        "active": false,
+        "authority": "official",
+        "claim": "venue",
+        "id": "e",
+        "revision": 4,
+        "value": "Hall E"
+      },
+      "f": {
+        "active": false,
+        "authority": "official",
+        "claim": "venue",
+        "id": "f",
+        "revision": 4,
+        "value": "Hall F"
+      },
+      "h": {
+        "active": true,
+        "authority": "official",
+        "claim": "venue",
+        "id": "h",
+        "revision": 5,
+        "value": "Hall H"
+      },
+      "i": {
+        "active": false,
+        "authority": "official",
+        "claim": "venue",
+        "id": "i",
+        "revision": 6,
+        "value": "Hall I"
+      },
+      "j": {
+        "active": true,
+        "authority": "official",
+        "claim": "venue",
+        "id": "j",
+        "revision": 7,
+        "value": "Hall J"
+      }
+    },
+    "scope": [
+      "venue"
+    ],
+    "model": "another-model-fixture"
+  },
+  "model_calls": 0,
+  "scope": "single-writer synthetic ledger conformance; not actual model memory"
+}

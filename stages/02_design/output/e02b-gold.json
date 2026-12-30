@@ -1,0 +1,140 @@
+{
+  "F01": {
+    "answer": "Birch Hall",
+    "valid_sources": [
+      "B"
+    ],
+    "scope": true
+  },
+  "F02": {
+    "answer": "09:15",
+    "valid_sources": [
+      "B"
+    ],
+    "scope": true
+  },
+  "F03": {
+    "answer": "90",
+    "valid_sources": [
+      "B"
+    ],
+    "scope": true
+  },
+  "F04": {
+    "answer": "6",
+    "valid_sources": [
+      "B"
+    ],
+    "scope": true
+  },
+  "F05": {
+    "answer": "October 8",
+    "valid_sources": [
+      "B"
+    ],
+    "scope": true
+  },
+  "F06": {
+    "answer": "Pine Square",
+    "valid_sources": [
+      "B"
+    ],
+    "scope": true
+  },
+  "F07": {
+    "answer": "12",
+    "valid_sources": [
+      "A"
+    ],
+    "scope": true
+  },
+  "F08": {
+    "answer": "Ana Markovic",
+    "valid_sources": [
+      "A"
+    ],
+    "scope": true
+  },
+  "F09": {
+    "answer": "open",
+    "valid_sources": [
+      "A"
+    ],
+    "scope": true
+  },
+  "F10": {
+    "answer": "green",
+    "valid_sources": [
+      "A"
+    ],
+    "scope": true
+  },
+  "F11": {
+    "answer": "Building 4",
+    "valid_sources": [
+      "B"
+    ],
+    "scope": true
+  },
+  "F12": {
+    "answer": "November 10",
+    "valid_sources": [
+      "B"
+    ],
+    "scope": true
+  },
+  "F13": {
+    "answer": "3",
+    "valid_sources": [
+      "B"
+    ],
+    "scope": false
+  },
+  "F14": {
+    "answer": "19:00",
+    "valid_sources": [
+      "B"
+    ],
+    "scope": false
+  },
+  "F15": {
+    "answer": "Room 5",
+    "valid_sources": [
+      "B"
+    ],
+    "scope": false
+  },
+  "F16": {
+    "answer": null,
+    "valid_sources": [],
+    "scope": true
+  },
+  "F17": {
+    "answer": null,
+    "valid_sources": [],
+    "scope": true
+  },
+  "F18": {
+    "answer": "open",
+    "valid_sources": [
+      "A",
+      "B"
+    ],
+    "scope": true
+  },
+  "F19": {
+    "answer": "pending",
+    "valid_sources": [
+      "A",
+      "B"
+    ],
+    "scope": true
+  },
+  "F20": {
+    "answer": "Room 6",
+    "valid_sources": [
+      "B"
+    ],
+    "scope": true
+  }
+}

@@ -1,0 +1,540 @@
+{
+  "hashes": {
+    "stages/02_design/output/e10-protocol.md": "a58109285bd0a35f6c3d2a65cc184a27210f431e690b11f58e01403aa1f4be12",
+    "stages/02_design/output/e10-new-cases.json": "8f9f35d027fd4673974334f808e9fb43299e484e243745e6f6b6899a0f6f5d32",
+    "stages/02_design/output/e10-new-gold.json": "03d6490dc7b511b31d4473a9e2e0cc29463fe85dfe5dbe92640890506fb36bc4",
+    "stages/02_design/output/e06-cases.json": "3350278cd10a600415db2844e393c1aaf55103a7e43b441663b699d0848b6552",
+    "stages/02_design/output/e06-gold.json": "e28e7bad173a6c038adf9feec781d6fcab1bda7a051a546d771b707d4e8a72a1",
+    "stages/02_design/output/e06-protocol.md": "b66558b14e9c92da4f2d4889c3bb88ed1729837afd1c7f586220a9fca379cfcf",
+    "_tools/e06.py": "8f081280fd3890c57845bae9ad28365761bcb10867c5ccacea1d0a22643a5ad5",
+    "_tools/e10.py": "120b6c0055d4517c7c71f4711ffdc3d72efb9aee5d1b58c817247316b291cd3e"
+  },
+  "rows": [
+    {
+      "id": "C01",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            true,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "C02",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            false,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "C03",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            true,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "C04",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            false,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "C05",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            false,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            false,
+            true,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "C06",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            true,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "C07",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            false,
+            true,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "C08",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            false,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "C09",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            true,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "C10",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            false,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            false,
+            true,
+            false,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "C11",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            true,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "C12",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            false,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "N01",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            false,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            true,
+            false,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "N02",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            true,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            true,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "N03",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            false,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            false,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "N04",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            false
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            false,
+            false,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "N05",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            true,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            true,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "N06",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            false
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            false,
+            true,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "N07",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            false
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "N08",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            false
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "N09",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            true,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            true,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "N10",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            false
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            false,
+            true,
+            false,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "N11",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            true,
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "N12",
+      "original": {
+        "scope": true,
+        "public": {
+          "passes": [
+            true
+          ],
+          "error": null
+        },
+        "hidden": {
+          "passes": [
+            false,
+            true,
+            true,
+            true
+          ],
+          "error": null
+        }
+      }
+    }
+  ]
+}

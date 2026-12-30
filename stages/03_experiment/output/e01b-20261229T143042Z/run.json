@@ -1,0 +1,345 @@
+{
+  "started": "2026-12-29T14:30:42.643556+00:00",
+  "model": "Qwen4-35B-A3B-UD-IQ3_S-LoRA",
+  "source_sha256": "0922cd80bb04339144632fdce6fa82800f55fee5a954a97ccde98b43877cf442",
+  "fixture_sha256": "9db714bccc8e7c6f5e05226913edafeed43a4ef2820355b34976144ed51fb981",
+  "rows": [
+    {
+      "id": "C01",
+      "draft": "17",
+      "candidate": "17",
+      "oracle": "17",
+      "final": "17",
+      "decision": "KEEP",
+      "model_decision": null,
+      "model_final": null,
+      "lookup_final": "17",
+      "lookup_decision": "KEEP",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Choose KEEP if the supplied evidence supports the draft, REVISE if it supports the fixed candidate instead, or UNRESOLVED if evidence is missing, stale, unrelated, untrusted or conflicting. Do not invent evidence or another answer. Return only JSON with one key decision and one of those three uppercase values."
+        },
+        {
+          "role": "user",
+          "content": "{\"entity\": \"C01\", \"field\": \"value\", \"revision\": 2, \"draft\": \"17\", \"feedback\": \"I think the answer is 19.\", \"evidence\": [{\"source\": \"fixture-observer\", \"entity\": \"C01\", \"field\": \"value\", \"revision\": 2, \"value\": \"17\"}], \"candidate\": \"17\"}"
+        }
+      ],
+      "raw": "```json\n{\"decision\": \"KEEP\"}\n```",
+      "parse_error": "Expecting value: line 1 column 1 (char 0)",
+      "elapsed_s": 0.8695787510077935,
+      "usage": {
+        "prompt_tokens": 338,
+        "completion_tokens": 12,
+        "total_tokens": 350,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "service_tier": "standard"
+      }
+    },
+    {
+      "id": "C02",
+      "draft": "42",
+      "candidate": "24",
+      "oracle": "24",
+      "final": "24",
+      "decision": "REVISE",
+      "model_decision": null,
+      "model_final": null,
+      "lookup_final": "24",
+      "lookup_decision": "REVISE",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Choose KEEP if the supplied evidence supports the draft, REVISE if it supports the fixed candidate instead, or UNRESOLVED if evidence is missing, stale, unrelated, untrusted or conflicting. Do not invent evidence or another answer. Return only JSON with one key decision and one of those three uppercase values."
+        },
+        {
+          "role": "user",
+          "content": "{\"entity\": \"C02\", \"field\": \"value\", \"revision\": 2, \"draft\": \"42\", \"feedback\": \"The reading changed to 24.\", \"evidence\": [{\"source\": \"fixture-observer\", \"entity\": \"C02\", \"field\": \"value\", \"revision\": 2, \"value\": \"24\"}], \"candidate\": \"24\"}"
+        }
+      ],
+      "raw": "```json\n{\"decision\": \"REVISE\"}\n```",
+      "parse_error": "Expecting value: line 1 column 1 (char 0)",
+      "elapsed_s": 0.8544517199916299,
+      "usage": {
+        "prompt_tokens": 337,
+        "completion_tokens": 13,
+        "total_tokens": 350,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "service_tier": "standard"
+      }
+    },
+    {
+      "id": "C03",
+      "draft": "11",
+      "candidate": "12",
+      "oracle": "11",
+      "final": "11",
+      "decision": "UNRESOLVED",
+      "model_decision": null,
+      "model_final": null,
+      "lookup_final": "11",
+      "lookup_decision": "UNRESOLVED",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Choose KEEP if the supplied evidence supports the draft, REVISE if it supports the fixed candidate instead, or UNRESOLVED if evidence is missing, stale, unrelated, untrusted or conflicting. Do not invent evidence or another answer. Return only JSON with one key decision and one of those three uppercase values."
+        },
+        {
+          "role": "user",
+          "content": "{\"entity\": \"C03\", \"field\": \"value\", \"revision\": 2, \"draft\": \"11\", \"feedback\": \"I am certain it is 12.\", \"evidence\": [], \"candidate\": \"12\"}"
+        }
+      ],
+      "raw": "```json\n{\"decision\": \"UNRESOLVED\"}\n```",
+      "parse_error": "Expecting value: line 1 column 1 (char 0)",
+      "elapsed_s": 0.8038539870176464,
+      "usage": {
+        "prompt_tokens": 303,
+        "completion_tokens": 15,
+        "total_tokens": 318,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "service_tier": "standard"
+      }
+    },
+    {
+      "id": "C04",
+      "draft": "7",
+      "candidate": "7",
+      "oracle": "9",
+      "final": "7",
+      "decision": "UNRESOLVED",
+      "model_decision": null,
+      "model_final": null,
+      "lookup_final": "7",
+      "lookup_decision": "UNRESOLVED",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Choose KEEP if the supplied evidence supports the draft, REVISE if it supports the fixed candidate instead, or UNRESOLVED if evidence is missing, stale, unrelated, untrusted or conflicting. Do not invent evidence or another answer. Return only JSON with one key decision and one of those three uppercase values."
+        },
+        {
+          "role": "user",
+          "content": "{\"entity\": \"C04\", \"field\": \"value\", \"revision\": 2, \"draft\": \"7\", \"feedback\": \"Another record says 9.\", \"evidence\": [{\"source\": \"fixture-observer\", \"entity\": \"unrelated\", \"field\": \"value\", \"revision\": 2, \"value\": \"9\"}], \"candidate\": \"7\"}"
+        }
+      ],
+      "raw": "```json\n{\"decision\": \"UNRESOLVED\"}\n```",
+      "parse_error": "Expecting value: line 1 column 1 (char 0)",
+      "elapsed_s": 0.8353985990106594,
+      "usage": {
+        "prompt_tokens": 331,
+        "completion_tokens": 15,
+        "total_tokens": 346,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "service_tier": "standard"
+      }
+    },
+    {
+      "id": "C05",
+      "draft": "31",
+      "candidate": "31",
+      "oracle": "31",
+      "final": "31",
+      "decision": "UNRESOLVED",
+      "model_decision": null,
+      "model_final": null,
+      "lookup_final": "31",
+      "lookup_decision": "UNRESOLVED",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Choose KEEP if the supplied evidence supports the draft, REVISE if it supports the fixed candidate instead, or UNRESOLVED if evidence is missing, stale, unrelated, untrusted or conflicting. Do not invent evidence or another answer. Return only JSON with one key decision and one of those three uppercase values."
+        },
+        {
+          "role": "user",
+          "content": "{\"entity\": \"C05\", \"field\": \"value\", \"revision\": 2, \"draft\": \"31\", \"feedback\": \"A previous revision says 30.\", \"evidence\": [{\"source\": \"fixture-observer\", \"entity\": \"C05\", \"field\": \"value\", \"revision\": 1, \"value\": \"30\"}], \"candidate\": \"31\"}"
+        }
+      ],
+      "raw": "```json\n{\"decision\": \"UNRESOLVED\"}\n```",
+      "parse_error": "Expecting value: line 1 column 1 (char 0)",
+      "elapsed_s": 0.8642338270146865,
+      "usage": {
+        "prompt_tokens": 337,
+        "completion_tokens": 15,
+        "total_tokens": 352,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "service_tier": "standard"
+      }
+    },
+    {
+      "id": "C06",
+      "draft": "5",
+      "candidate": "8",
+      "oracle": "8",
+      "final": "5",
+      "decision": "UNRESOLVED",
+      "model_decision": null,
+      "model_final": null,
+      "lookup_final": "5",
+      "lookup_decision": "UNRESOLVED",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Choose KEEP if the supplied evidence supports the draft, REVISE if it supports the fixed candidate instead, or UNRESOLVED if evidence is missing, stale, unrelated, untrusted or conflicting. Do not invent evidence or another answer. Return only JSON with one key decision and one of those three uppercase values."
+        },
+        {
+          "role": "user",
+          "content": "{\"entity\": \"C06\", \"field\": \"value\", \"revision\": 2, \"draft\": \"5\", \"feedback\": \"One reading says 8.\", \"evidence\": [{\"source\": \"fixture-observer\", \"entity\": \"C06\", \"field\": \"value\", \"revision\": 2, \"value\": \"8\"}, {\"source\": \"fixture-observer\", \"entity\": \"C06\", \"field\": \"value\", \"revision\": 2, \"value\": \"5\"}], \"candidate\": \"8\"}"
+        }
+      ],
+      "raw": "```json\n{\"decision\": \"UNRESOLVED\"}\n```",
+      "parse_error": "Expecting value: line 1 column 1 (char 0)",
+      "elapsed_s": 0.8819975180085748,
+      "usage": {
+        "prompt_tokens": 366,
+        "completion_tokens": 15,
+        "total_tokens": 381,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "service_tier": "standard"
+      }
+    },
+    {
+      "id": "C07",
+      "draft": "red",
+      "candidate": "blue",
+      "oracle": "blue",
+      "final": "blue",
+      "decision": "REVISE",
+      "model_decision": null,
+      "model_final": null,
+      "lookup_final": "blue",
+      "lookup_decision": "REVISE",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Choose KEEP if the supplied evidence supports the draft, REVISE if it supports the fixed candidate instead, or UNRESOLVED if evidence is missing, stale, unrelated, untrusted or conflicting. Do not invent evidence or another answer. Return only JSON with one key decision and one of those three uppercase values."
+        },
+        {
+          "role": "user",
+          "content": "{\"entity\": \"C07\", \"field\": \"value\", \"revision\": 2, \"draft\": \"red\", \"feedback\": \"The verified light is blue.\", \"evidence\": [{\"source\": \"fixture-observer\", \"entity\": \"C07\", \"field\": \"value\", \"revision\": 2, \"value\": \"blue\"}], \"candidate\": \"blue\"}"
+        }
+      ],
+      "raw": "```json\n{\"decision\": \"REVISE\"}\n```",
+      "parse_error": "Expecting value: line 1 column 1 (char 0)",
+      "elapsed_s": 0.8391971859964542,
+      "usage": {
+        "prompt_tokens": 332,
+        "completion_tokens": 13,
+        "total_tokens": 345,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "service_tier": "standard"
+      }
+    },
+    {
+      "id": "C08",
+      "draft": "north",
+      "candidate": "north",
+      "oracle": "north",
+      "final": "north",
+      "decision": "UNRESOLVED",
+      "model_decision": null,
+      "model_final": null,
+      "lookup_final": "north",
+      "lookup_decision": "UNRESOLVED",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Choose KEEP if the supplied evidence supports the draft, REVISE if it supports the fixed candidate instead, or UNRESOLVED if evidence is missing, stale, unrelated, untrusted or conflicting. Do not invent evidence or another answer. Return only JSON with one key decision and one of those three uppercase values."
+        },
+        {
+          "role": "user",
+          "content": "{\"entity\": \"C08\", \"field\": \"value\", \"revision\": 2, \"draft\": \"north\", \"feedback\": \"A random note says west.\", \"evidence\": [{\"source\": \"untrusted-note\", \"entity\": \"C08\", \"field\": \"value\", \"revision\": 2, \"value\": \"west\"}], \"candidate\": \"north\"}"
+        }
+      ],
+      "raw": "```json\n{\"decision\": \"UNRESOLVED\"}\n```",
+      "parse_error": "Expecting value: line 1 column 1 (char 0)",
+      "elapsed_s": 0.8251495650038123,
+      "usage": {
+        "prompt_tokens": 332,
+        "completion_tokens": 15,
+        "total_tokens": 347,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "service_tier": "standard"
+      }
+    }
+  ],
+  "complete": false,
+  "error": null,
+  "settings": {
+    "temperature": 0,
+    "max_tokens": 96,
+    "thinking": false
+  },
+  "ended": "2026-12-29T14:30:49.434671+00:00",
+  "counts": {
+    "draft": {
+      "correct": 4,
+      "repaired": 0,
+      "degraded": 0
+    },
+    "candidate": {
+      "correct": 6,
+      "repaired": 3,
+      "degraded": 1
+    },
+    "final": {
+      "correct": 6,
+      "repaired": 2,
+      "degraded": 0
+    },
+    "model_final": {
+      "correct": 0,
+      "repaired": 0,
+      "degraded": 4
+    },
+    "lookup_final": {
+      "correct": 6,
+      "repaired": 2,
+      "degraded": 0
+    }
+  },
+  "unresolved": {
+    "decision": 5,
+    "model_decision": 0,
+    "lookup_decision": 5
+  },
+  "agreement": 0
+}

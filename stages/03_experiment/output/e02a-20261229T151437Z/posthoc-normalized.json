@@ -1,0 +1,121 @@
+{
+  "source_sha256": "e610a8e825a80fa88298b830594fea1d5954e8d3e125fb83adc273f5f5517a33",
+  "method": "post-hoc leading complete JSON fence, ignoring extra prose; original run incomplete",
+  "coverage": 16,
+  "counts": {
+    "draft": {
+      "cases": 16,
+      "known_claims": 29,
+      "correct_claims": 22,
+      "citation_supported": 20,
+      "repaired": 0,
+      "degraded": 0,
+      "initial_wrong": 7,
+      "initial_right": 22,
+      "unknown_claims": 3,
+      "unauthorized_patches": 0,
+      "patches": 0,
+      "verdict_matches": 0,
+      "missed_supported_revisions": 0,
+      "unresolved": 0
+    },
+    "unconditional": {
+      "cases": 16,
+      "known_claims": 29,
+      "correct_claims": 24,
+      "citation_supported": 23,
+      "repaired": 7,
+      "degraded": 5,
+      "initial_wrong": 7,
+      "initial_right": 22,
+      "unknown_claims": 3,
+      "unauthorized_patches": 3,
+      "patches": 18,
+      "verdict_matches": 7,
+      "missed_supported_revisions": 0,
+      "unresolved": 0
+    },
+    "gate": {
+      "cases": 16,
+      "known_claims": 29,
+      "correct_claims": 27,
+      "citation_supported": 27,
+      "repaired": 5,
+      "degraded": 0,
+      "initial_wrong": 7,
+      "initial_right": 22,
+      "unknown_claims": 3,
+      "unauthorized_patches": 0,
+      "patches": 18,
+      "verdict_matches": 18,
+      "missed_supported_revisions": 0,
+      "unresolved": 4
+    },
+    "model": {
+      "cases": 16,
+      "known_claims": 29,
+      "correct_claims": 27,
+      "citation_supported": 27,
+      "repaired": 5,
+      "degraded": 0,
+      "initial_wrong": 7,
+      "initial_right": 22,
+      "unknown_claims": 3,
+      "unauthorized_patches": 0,
+      "patches": 18,
+      "verdict_matches": 15,
+      "missed_supported_revisions": 0,
+      "unresolved": 7
+    },
+    "lookup": {
+      "cases": 16,
+      "known_claims": 29,
+      "correct_claims": 28,
+      "citation_supported": 28,
+      "repaired": 6,
+      "degraded": 0,
+      "initial_wrong": 7,
+      "initial_right": 22,
+      "unknown_claims": 3,
+      "unauthorized_patches": 0,
+      "patches": 0,
+      "verdict_matches": 0,
+      "missed_supported_revisions": 0,
+      "unresolved": 0
+    }
+  },
+  "deviations": [
+    {
+      "case": "D04",
+      "model": {
+        "p1": "UNRESOLVED"
+      },
+      "gate": {
+        "p1": "KEEP"
+      }
+    },
+    {
+      "case": "D05",
+      "model": {
+        "p1": "UNRESOLVED"
+      },
+      "gate": {
+        "p1": "KEEP"
+      }
+    },
+    {
+      "case": "D06",
+      "model": {
+        "p1": "UNRESOLVED"
+      },
+      "gate": {
+        "p1": "KEEP"
+      }
+    }
+  ],
+  "tokens": {
+    "prompt": 11053,
+    "completion": 1942
+  },
+  "elapsed_s": 29.255035603011493
+}

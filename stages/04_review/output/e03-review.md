@@ -1,0 +1,9 @@
+# E03 — correction ledger conformance
+
+[Protocol](../../02_design/output/e03-protocol.md), [implementation](../../../_tools/e03_ledger.py), [initial 18 checks](../../03_experiment/output/e03-offline.json), [v2 21 checks](../../03_experiment/output/e03-v2-offline.json), [v3 23 checks](../../03_experiment/output/e03-v3-offline.json), [latest check](../../03_experiment/output/e03-v3-offline-check.md).
+
+Initial test completed 18 checks; inspection exposed two late-event concerns, so the separately versioned v2 added tests for late same-revision conflict and withdrawn latest source not reviving a prior revision. Further inspection exposed an already-withdrawn newer revision that should invalidate old evidence; v3 added two tests. All 23 latest checks pass, 22 accepted events, no model calls. The earlier test outputs remain intact and Git preserves each implementation revision.
+
+A real subprocess reopened the ledger and reconstructed state, head and event count. Recording a different model ID did not alter claims (metadata simulation, not a live model exchange). Authorized correction preserves unrelated claims; withdraw invalidates verification but preserves the old value as unverified; fresh same-value citation re-grounds it. Stale preconditions, untrusted observations, out-of-scope patches, unsupported values, conflicts, stale revival, tampered and truncated records reject. No private model reasoning is stored.
+
+Limits: structured observations are assumed authentic; no semantic evidence verification or subjective continuity. Single writer only, fsync append; not designed for concurrent edits, arbitrary hostile events, production transactions or malicious rewrite of the whole chain. Integrity can be checked relative to a separately trusted head. No server or production deployment. It is a tested component candidate, not a persistent conversational agent.

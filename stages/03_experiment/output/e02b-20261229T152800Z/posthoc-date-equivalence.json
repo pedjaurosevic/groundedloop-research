@@ -1,0 +1,70 @@
+{
+  "source_sha256": "78f0067380a8cab3e6d21ff48eeeb505d5a94a728adc99cae243993c5085ead1",
+  "method": "post-hoc month-specific day equivalence for F05/F12 only; original preregistered score retained",
+  "results": {
+    "draft": {
+      "cases": 20,
+      "known": 18,
+      "correct": 8,
+      "initial_right": 8,
+      "initial_wrong": 10,
+      "repairs": 0,
+      "regressions": 0,
+      "scope_violations": 0,
+      "supported_citations": 6,
+      "unknown_cases": 2,
+      "unknown_marked": 0,
+      "unresolved": 0,
+      "updates": 0,
+      "cite_only": 0
+    },
+    "direct": {
+      "cases": 20,
+      "known": 18,
+      "correct": 15,
+      "initial_right": 8,
+      "initial_wrong": 10,
+      "repairs": 7,
+      "regressions": 0,
+      "scope_violations": 0,
+      "supported_citations": 15,
+      "unknown_cases": 2,
+      "unknown_marked": 2,
+      "unresolved": 2,
+      "updates": 9,
+      "cite_only": 2
+    },
+    "critic": {
+      "cases": 20,
+      "known": 18,
+      "correct": 15,
+      "initial_right": 8,
+      "initial_wrong": 10,
+      "repairs": 7,
+      "regressions": 0,
+      "scope_violations": 0,
+      "supported_citations": 15,
+      "unknown_cases": 2,
+      "unknown_marked": 2,
+      "unresolved": 2,
+      "updates": 9,
+      "cite_only": 2
+    },
+    "shield": {
+      "cases": 20,
+      "known": 18,
+      "correct": 15,
+      "initial_right": 8,
+      "initial_wrong": 10,
+      "repairs": 7,
+      "regressions": 0,
+      "scope_violations": 0,
+      "supported_citations": 15,
+      "unknown_cases": 2,
+      "unknown_marked": 2,
+      "unresolved": 2,
+      "updates": 9,
+      "cite_only": 2
+    }
+  }
+}

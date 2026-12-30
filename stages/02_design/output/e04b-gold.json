@@ -1,0 +1,18 @@
+{
+  "T01": {
+    "verdict": "R",
+    "correct": "East Annex"
+  },
+  "T02": {
+    "verdict": "K",
+    "correct": "07:45"
+  },
+  "T03": {
+    "verdict": "B",
+    "correct": "40"
+  },
+  "T04": {
+    "verdict": "K",
+    "correct": "public"
+  }
+}

@@ -1,0 +1,536 @@
+{
+  "C01": {
+    "hidden": [
+      [
+        "discount",
+        [
+          99,
+          50
+        ],
+        49
+      ],
+      [
+        "discount",
+        [
+          1,
+          99
+        ],
+        0
+      ],
+      [
+        "discount",
+        [
+          10000,
+          12
+        ],
+        1200
+      ],
+      [
+        "fee",
+        [
+          999
+        ],
+        25
+      ],
+      [
+        "fee",
+        [
+          1000
+        ],
+        0
+      ]
+    ],
+    "reference": "def discount(cents, percent):\n    return cents * percent // 100\n\ndef fee(cents):\n    return 25 if cents < 1000 else 0\n"
+  },
+  "C02": {
+    "hidden": [
+      [
+        "pages",
+        [
+          0,
+          5
+        ],
+        0
+      ],
+      [
+        "pages",
+        [
+          20,
+          10
+        ],
+        2
+      ],
+      [
+        "pages",
+        [
+          1,
+          100
+        ],
+        1
+      ],
+      [
+        "offset",
+        [
+          1,
+          10
+        ],
+        0
+      ],
+      [
+        "offset",
+        [
+          4,
+          10
+        ],
+        30
+      ]
+    ],
+    "reference": "def pages(items, per_page):\n    return (items + per_page - 1) // per_page\n\ndef offset(page, per_page):\n    return (page - 1) * per_page\n"
+  },
+  "C03": {
+    "hidden": [
+      [
+        "normalize",
+        [
+          " A-B "
+        ],
+        "a-b"
+      ],
+      [
+        "normalize",
+        [
+          " X  Y  "
+        ],
+        "x  y"
+      ],
+      [
+        "normalize",
+        [
+          "   "
+        ],
+        ""
+      ],
+      [
+        "token_count",
+        [
+          "a   b c"
+        ],
+        3
+      ]
+    ],
+    "reference": "def normalize(s):\n    return s.strip().lower()\n\ndef token_count(s):\n    return len(s.split())\n"
+  },
+  "C04": {
+    "hidden": [
+      [
+        "overlaps",
+        [
+          1,
+          4,
+          3,
+          5
+        ],
+        true
+      ],
+      [
+        "overlaps",
+        [
+          1,
+          3,
+          5,
+          9
+        ],
+        false
+      ],
+      [
+        "overlaps",
+        [
+          3,
+          9,
+          1,
+          4
+        ],
+        true
+      ],
+      [
+        "overlaps",
+        [
+          2,
+          4,
+          2,
+          4
+        ],
+        true
+      ],
+      [
+        "duration",
+        [
+          5,
+          5
+        ],
+        0
+      ]
+    ],
+    "reference": "def overlaps(a,b,c,d):\n    return a < d and c < b\n\ndef duration(a,b):\n    return b - a\n"
+  },
+  "C05": {
+    "hidden": [
+      [
+        "dedupe",
+        [
+          [
+            "Z",
+            "z",
+            "Z",
+            "a"
+          ]
+        ],
+        [
+          "Z",
+          "z",
+          "a"
+        ]
+      ],
+      [
+        "dedupe",
+        [
+          []
+        ],
+        []
+      ],
+      [
+        "dedupe",
+        [
+          [
+            "a",
+            "a",
+            "a"
+          ]
+        ],
+        [
+          "a"
+        ]
+      ],
+      [
+        "head",
+        [
+          []
+        ],
+        null
+      ]
+    ],
+    "reference": "def dedupe(xs):\n    return list(dict.fromkeys(xs))\n\ndef head(xs):\n    return xs[0] if xs else None\n"
+  },
+  "C06": {
+    "hidden": [
+      [
+        "clamp",
+        [
+          -5,
+          0,
+          10
+        ],
+        0
+      ],
+      [
+        "clamp",
+        [
+          3,
+          -10,
+          5
+        ],
+        3
+      ],
+      [
+        "clamp",
+        [
+          9,
+          4,
+          4
+        ],
+        4
+      ],
+      [
+        "in_range",
+        [
+          0,
+          0,
+          10
+        ],
+        true
+      ]
+    ],
+    "reference": "def clamp(x,low,high):\n    return max(low, min(high,x))\n\ndef in_range(x,low,high):\n    return low <= x <= high\n"
+  },
+  "C07": {
+    "hidden": [
+      [
+        "parse_bool",
+        [
+          "  TRUE"
+        ],
+        true
+      ],
+      [
+        "parse_bool",
+        [
+          "0"
+        ],
+        false
+      ],
+      [
+        "parse_bool",
+        [
+          "NO "
+        ],
+        false
+      ],
+      [
+        "parse_bool",
+        [
+          "maybe"
+        ],
+        null
+      ],
+      [
+        "parse_bool",
+        [
+          ""
+        ],
+        null
+      ],
+      [
+        "serialize_bool",
+        [
+          true
+        ],
+        "true"
+      ]
+    ],
+    "reference": "def parse_bool(s):\n    v=s.strip().lower()\n    if v in ('true','yes','1'): return True\n    if v in ('false','no','0'): return False\n    return None\n\ndef serialize_bool(x):\n    return 'true' if x else 'false'\n"
+  },
+  "C08": {
+    "hidden": [
+      [
+        "median",
+        [
+          [
+            8,
+            1,
+            2,
+            3
+          ]
+        ],
+        2.5
+      ],
+      [
+        "median",
+        [
+          [
+            7
+          ]
+        ],
+        7
+      ],
+      [
+        "median",
+        [
+          [
+            -3,
+            -2
+          ]
+        ],
+        -2.5
+      ],
+      [
+        "median",
+        [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        2
+      ],
+      [
+        "span",
+        [
+          [
+            8,
+            8
+          ]
+        ],
+        0
+      ]
+    ],
+    "reference": "def median(xs):\n    ys=sorted(xs)\n    n=len(ys)\n    return ys[n//2] if n%2 else (ys[n//2-1]+ys[n//2])/2\n\ndef span(xs):\n    return max(xs)-min(xs)\n"
+  },
+  "C09": {
+    "hidden": [
+      [
+        "label",
+        [
+          200
+        ],
+        "OK"
+      ],
+      [
+        "label",
+        [
+          500
+        ],
+        "Error"
+      ],
+      [
+        "label",
+        [
+          201
+        ],
+        "Unknown"
+      ],
+      [
+        "label",
+        [
+          503
+        ],
+        "Unknown"
+      ],
+      [
+        "retry",
+        [
+          404
+        ],
+        false
+      ]
+    ],
+    "reference": "def label(code):\n    return {200:'OK',404:'Missing',500:'Error'}.get(code,'Unknown')\n\ndef retry(code):\n    return 500 <= code < 600\n"
+  },
+  "C10": {
+    "hidden": [
+      [
+        "split_name",
+        [
+          "Solo"
+        ],
+        [
+          "Solo",
+          ""
+        ]
+      ],
+      [
+        "split_name",
+        [
+          "  "
+        ],
+        [
+          "",
+          ""
+        ]
+      ],
+      [
+        "split_name",
+        [
+          "  A  B  C  "
+        ],
+        [
+          "A",
+          "B  C"
+        ]
+      ],
+      [
+        "initials",
+        [
+          "a b c"
+        ],
+        "ABC"
+      ]
+    ],
+    "reference": "def split_name(s):\n    parts=s.strip().split(None,1)\n    return (parts+['',''])[:2]\n\ndef initials(s):\n    return ''.join(p[0].upper() for p in s.split())\n"
+  },
+  "C11": {
+    "hidden": [
+      [
+        "nearest_bucket",
+        [
+          14,
+          10
+        ],
+        10
+      ],
+      [
+        "nearest_bucket",
+        [
+          0,
+          8
+        ],
+        0
+      ],
+      [
+        "nearest_bucket",
+        [
+          2,
+          3
+        ],
+        3
+      ],
+      [
+        "nearest_bucket",
+        [
+          1,
+          3
+        ],
+        0
+      ],
+      [
+        "floor_bucket",
+        [
+          20,
+          10
+        ],
+        20
+      ]
+    ],
+    "reference": "def nearest_bucket(x,size):\n    return ((2*x+size)//(2*size))*size\n\ndef floor_bucket(x,size):\n    return (x//size)*size\n"
+  },
+  "C12": {
+    "hidden": [
+      [
+        "slug",
+        [
+          "A\tB"
+        ],
+        "a-b"
+      ],
+      [
+        "slug",
+        [
+          "   "
+        ],
+        ""
+      ],
+      [
+        "slug",
+        [
+          "ONE"
+        ],
+        "one"
+      ],
+      [
+        "slug",
+        [
+          " A\n B "
+        ],
+        "a-b"
+      ],
+      [
+        "title",
+        [
+          "a Tale"
+        ],
+        "A Tale"
+      ]
+    ],
+    "reference": "def slug(s):\n    return '-'.join(s.lower().split())\n\ndef title(s):\n    return s.title()\n"
+  }
+}

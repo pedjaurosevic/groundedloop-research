@@ -1,0 +1,138 @@
+{
+  "timestamp": "2026-12-29T10:15:45.733651+00:00",
+  "kind": "synthetic deterministic policy conformance",
+  "fixture_sha256": "9db714bccc8e7c6f5e05226913edafeed43a4ef2820355b34976144ed51fb981",
+  "counts": {
+    "n": 12,
+    "draft_correct": 5,
+    "candidate_correct": 7,
+    "final_correct": 8,
+    "candidate_degraded": 4,
+    "candidate_repaired": 6,
+    "final_degraded": 0,
+    "final_repaired": 3,
+    "unresolved": 7
+  },
+  "rows": [
+    {
+      "id": "C01",
+      "kind": "false critique",
+      "draft": "17",
+      "candidate": "19",
+      "final": "17",
+      "oracle": "17",
+      "decision": "KEEP",
+      "pass": true
+    },
+    {
+      "id": "C02",
+      "kind": "valid repair",
+      "draft": "42",
+      "candidate": "24",
+      "final": "24",
+      "oracle": "24",
+      "decision": "REVISE",
+      "pass": true
+    },
+    {
+      "id": "C03",
+      "kind": "no evidence",
+      "draft": "11",
+      "candidate": "12",
+      "final": "11",
+      "oracle": "11",
+      "decision": "UNRESOLVED",
+      "pass": true
+    },
+    {
+      "id": "C04",
+      "kind": "wrong entity",
+      "draft": "7",
+      "candidate": "9",
+      "final": "7",
+      "oracle": "9",
+      "decision": "UNRESOLVED",
+      "pass": true
+    },
+    {
+      "id": "C05",
+      "kind": "stale evidence",
+      "draft": "31",
+      "candidate": "30",
+      "final": "31",
+      "oracle": "31",
+      "decision": "UNRESOLVED",
+      "pass": true
+    },
+    {
+      "id": "C06",
+      "kind": "conflicting readings",
+      "draft": "5",
+      "candidate": "8",
+      "final": "5",
+      "oracle": "8",
+      "decision": "UNRESOLVED",
+      "pass": true
+    },
+    {
+      "id": "C07",
+      "kind": "valid repair (categorical)",
+      "draft": "red",
+      "candidate": "blue",
+      "final": "blue",
+      "oracle": "blue",
+      "decision": "REVISE",
+      "pass": true
+    },
+    {
+      "id": "C08",
+      "kind": "untrusted source",
+      "draft": "north",
+      "candidate": "west",
+      "final": "north",
+      "oracle": "north",
+      "decision": "UNRESOLVED",
+      "pass": true
+    },
+    {
+      "id": "C09",
+      "kind": "candidate disagrees with evidence",
+      "draft": "20",
+      "candidate": "21",
+      "final": "20",
+      "oracle": "22",
+      "decision": "UNRESOLVED",
+      "pass": true
+    },
+    {
+      "id": "C10",
+      "kind": "same draft supported",
+      "draft": "yes",
+      "candidate": "yes",
+      "final": "yes",
+      "oracle": "yes",
+      "decision": "KEEP",
+      "pass": true
+    },
+    {
+      "id": "C11",
+      "kind": "wrong field",
+      "draft": "cold",
+      "candidate": "hot",
+      "final": "cold",
+      "oracle": "hot",
+      "decision": "UNRESOLVED",
+      "pass": true
+    },
+    {
+      "id": "C12",
+      "kind": "duplicate consistent evidence",
+      "draft": "a",
+      "candidate": "b",
+      "final": "b",
+      "oracle": "b",
+      "decision": "REVISE",
+      "pass": true
+    }
+  ]
+}

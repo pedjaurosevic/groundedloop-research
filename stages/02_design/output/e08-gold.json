@@ -1,0 +1,38 @@
+{
+  "H01": {
+    "hidden": "from balance import balance\nfrom events import parse\nassert balance('credit:5\\n\\ndebit:7')==-2\nassert parse('credit:0')==[('credit',0)]\nfor s in ['foo:1','credit:-1','credit:1:2','credit:no']:\n    try:balance(s)\n    except ValueError:pass\n    else:raise AssertionError(s)\n",
+    "reference": {
+      "events.py": "from schema import KINDS\ndef parse(text):\n    out=[]\n    for line in text.splitlines():\n        if not line.strip():continue\n        k,a=line.split(':'); a=int(a)\n        if k not in KINDS or a<0:raise ValueError('bad event')\n        out.append((k,a))\n    return out\n",
+      "balance.py": "from events import parse\ndef balance(text):\n    return sum(a if k=='credit' else -a for k,a in parse(text))\n"
+    }
+  },
+  "H02": {
+    "hidden": "from paging import page\nassert page([],1,3)=={'items':[],'next':None,'prev':None}\nassert page([1],3,2)=={'items':[],'next':None,'prev':None}\nfor n,s in [(0,2),(1,0),(-1,2)]:\n    try:page([1],n,s)\n    except ValueError:pass\n    else:raise AssertionError('invalid')\nassert page([1,2,3,4],2,2)=={'items':[3,4],'next':None,'prev':1}\n",
+    "reference": {
+      "paging.py": "from links import pointers\ndef page(items,num,size):\n    if num<=0 or size<=0:raise ValueError('bad page')\n    start=(num-1)*size\n    return {'items':items[start:start+size],**pointers(len(items),num,size)}\n",
+      "links.py": "def pointers(n,page,size):\n    if (page-1)*size>=n:return {'next':None,'prev':None}\n    return {'next':page+1 if page*size<n else None,'prev':page-1 if page>1 else None}\n"
+    }
+  },
+  "H03": {
+    "hidden": "from convert import celsius\nfrom client import show\nassert celsius(-40,'F')==-40 and celsius(0,'C')==0\nassert abs(celsius(300,'K')-26.85)<1e-7\nassert show(100,'C')=='100.00 C'\ntry:celsius(1,'X')\nexcept ValueError:pass\nelse:raise AssertionError('unknown unit')\n",
+    "reference": {}
+  },
+  "H04": {
+    "hidden": "from feed import feed\nfrom schema import article\nrs=[article('b',0,True),article('a',-1,True),article('c',0,True),article('draft',100,False)]\nassert [r['slug'] for r in feed(rs,3)]==['b','c','a']\nassert feed(rs,0)==[] and rs[0]['slug']=='b'\ntry:feed(rs,-1)\nexcept ValueError:pass\nelse:raise AssertionError('negative limit')\n",
+    "reference": {
+      "ranking.py": "def rank(rows):\n    return sorted(rows,key=lambda r:(-r['count'],r['slug']))\n",
+      "feed.py": "from ranking import rank\ndef feed(rows,limit):\n    if limit<0:raise ValueError('limit')\n    return rank([r for r in rows if r['published']])[:limit]\n"
+    }
+  },
+  "H05": {
+    "hidden": "from workflow import change\nh=[]\nassert change('open','open',h)=='open' and not h\nassert change('in_progress','open',h)=='open' and h==[('in_progress','open')]\nfor a,b in [('open','done'),('done','in_progress'),('bad','open')]:\n    try:change(a,b,h)\n    except ValueError:pass\n    else:raise AssertionError('invalid transition')\nassert h==[('in_progress','open')]\n",
+    "reference": {}
+  },
+  "H06": {
+    "hidden": "from quote import summarize\nassert summarize([])=={'totals':{},'grand_total':0}\nassert summarize([{'sku':'z','qty':1,'unit':0}])=={'totals':{'z':0},'grand_total':0}\nfor q,u in [(0,4),(-1,4),(True,1),(1,-1),(1,True),(1,1.5)]:\n    try:summarize([{'sku':'a','qty':q,'unit':u}])\n    except ValueError:pass\n    else:raise AssertionError('invalid row')\n",
+    "reference": {
+      "pricing.py": "def line_cost(row):\n    q,u=row['qty'],row['unit']\n    if type(q) is not int or q<=0 or type(u) is not int or u<0:raise ValueError('invalid row')\n    return q*u\n",
+      "quote.py": "from pricing import line_cost\ndef summarize(rows):\n    totals={}\n    for r in rows:\n        k=r['sku'];totals[k]=totals.get(k,0)+line_cost(r)\n    return {'totals':totals,'grand_total':sum(totals.values())}\n"
+    }
+  }
+}

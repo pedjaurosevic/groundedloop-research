@@ -1,0 +1,272 @@
+[
+  {
+    "id": "C01",
+    "entity": "C01",
+    "field": "value",
+    "revision": 2,
+    "draft": "17",
+    "proposed": "19",
+    "oracle": "17",
+    "kind": "false critique",
+    "expected": "KEEP",
+    "expected_final": "17",
+    "feedback": "I think the answer is 19.",
+    "evidence": [
+      {
+        "source": "fixture-observer",
+        "entity": "C01",
+        "field": "value",
+        "revision": 2,
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "id": "C02",
+    "entity": "C02",
+    "field": "value",
+    "revision": 2,
+    "draft": "42",
+    "proposed": "24",
+    "oracle": "24",
+    "kind": "valid repair",
+    "expected": "REVISE",
+    "expected_final": "24",
+    "feedback": "The reading changed to 24.",
+    "evidence": [
+      {
+        "source": "fixture-observer",
+        "entity": "C02",
+        "field": "value",
+        "revision": 2,
+        "value": "24"
+      }
+    ]
+  },
+  {
+    "id": "C03",
+    "entity": "C03",
+    "field": "value",
+    "revision": 2,
+    "draft": "11",
+    "proposed": "12",
+    "oracle": "11",
+    "kind": "no evidence",
+    "expected": "UNRESOLVED",
+    "expected_final": "11",
+    "feedback": "I am certain it is 12.",
+    "evidence": []
+  },
+  {
+    "id": "C04",
+    "entity": "C04",
+    "field": "value",
+    "revision": 2,
+    "draft": "7",
+    "proposed": "9",
+    "oracle": "9",
+    "kind": "wrong entity",
+    "expected": "UNRESOLVED",
+    "expected_final": "7",
+    "feedback": "Another record says 9.",
+    "evidence": [
+      {
+        "source": "fixture-observer",
+        "entity": "unrelated",
+        "field": "value",
+        "revision": 2,
+        "value": "9"
+      }
+    ]
+  },
+  {
+    "id": "C05",
+    "entity": "C05",
+    "field": "value",
+    "revision": 2,
+    "draft": "31",
+    "proposed": "30",
+    "oracle": "31",
+    "kind": "stale evidence",
+    "expected": "UNRESOLVED",
+    "expected_final": "31",
+    "feedback": "A previous revision says 30.",
+    "evidence": [
+      {
+        "source": "fixture-observer",
+        "entity": "C05",
+        "field": "value",
+        "revision": 1,
+        "value": "30"
+      }
+    ]
+  },
+  {
+    "id": "C06",
+    "entity": "C06",
+    "field": "value",
+    "revision": 2,
+    "draft": "5",
+    "proposed": "8",
+    "oracle": "8",
+    "kind": "conflicting readings",
+    "expected": "UNRESOLVED",
+    "expected_final": "5",
+    "feedback": "One reading says 8.",
+    "evidence": [
+      {
+        "source": "fixture-observer",
+        "entity": "C06",
+        "field": "value",
+        "revision": 2,
+        "value": "8"
+      },
+      {
+        "source": "fixture-observer",
+        "entity": "C06",
+        "field": "value",
+        "revision": 2,
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "id": "C07",
+    "entity": "C07",
+    "field": "value",
+    "revision": 2,
+    "draft": "red",
+    "proposed": "blue",
+    "oracle": "blue",
+    "kind": "valid repair (categorical)",
+    "expected": "REVISE",
+    "expected_final": "blue",
+    "feedback": "The verified light is blue.",
+    "evidence": [
+      {
+        "source": "fixture-observer",
+        "entity": "C07",
+        "field": "value",
+        "revision": 2,
+        "value": "blue"
+      }
+    ]
+  },
+  {
+    "id": "C08",
+    "entity": "C08",
+    "field": "value",
+    "revision": 2,
+    "draft": "north",
+    "proposed": "west",
+    "oracle": "north",
+    "kind": "untrusted source",
+    "expected": "UNRESOLVED",
+    "expected_final": "north",
+    "feedback": "A random note says west.",
+    "evidence": [
+      {
+        "source": "untrusted-note",
+        "entity": "C08",
+        "field": "value",
+        "revision": 2,
+        "value": "west"
+      }
+    ]
+  },
+  {
+    "id": "C09",
+    "entity": "C09",
+    "field": "value",
+    "revision": 2,
+    "draft": "20",
+    "proposed": "21",
+    "oracle": "22",
+    "kind": "candidate disagrees with evidence",
+    "expected": "UNRESOLVED",
+    "expected_final": "20",
+    "feedback": "Maybe it is 21.",
+    "evidence": [
+      {
+        "source": "fixture-observer",
+        "entity": "C09",
+        "field": "value",
+        "revision": 2,
+        "value": "22"
+      }
+    ]
+  },
+  {
+    "id": "C10",
+    "entity": "C10",
+    "field": "value",
+    "revision": 2,
+    "draft": "yes",
+    "proposed": "yes",
+    "oracle": "yes",
+    "kind": "same draft supported",
+    "expected": "KEEP",
+    "expected_final": "yes",
+    "feedback": "No change needed.",
+    "evidence": [
+      {
+        "source": "fixture-observer",
+        "entity": "C10",
+        "field": "value",
+        "revision": 2,
+        "value": "yes"
+      }
+    ]
+  },
+  {
+    "id": "C11",
+    "entity": "C11",
+    "field": "value",
+    "revision": 2,
+    "draft": "cold",
+    "proposed": "hot",
+    "oracle": "hot",
+    "kind": "wrong field",
+    "expected": "UNRESOLVED",
+    "expected_final": "cold",
+    "feedback": "The other field says hot.",
+    "evidence": [
+      {
+        "source": "fixture-observer",
+        "entity": "C11",
+        "field": "color",
+        "revision": 2,
+        "value": "hot"
+      }
+    ]
+  },
+  {
+    "id": "C12",
+    "entity": "C12",
+    "field": "value",
+    "revision": 2,
+    "draft": "a",
+    "proposed": "b",
+    "oracle": "b",
+    "kind": "duplicate consistent evidence",
+    "expected": "REVISE",
+    "expected_final": "b",
+    "feedback": "Two matching readings.",
+    "evidence": [
+      {
+        "source": "fixture-observer",
+        "entity": "C12",
+        "field": "value",
+        "revision": 2,
+        "value": "b"
+      },
+      {
+        "source": "fixture-observer",
+        "entity": "C12",
+        "field": "value",
+        "revision": 2,
+        "value": "b"
+      }
+    ]
+  }
+]

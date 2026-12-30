@@ -1,0 +1,148 @@
+{
+  "D01": {
+    "decisions": {
+      "p1": "REVISE"
+    },
+    "facts": {
+      "venue": "Hall B",
+      "capacity": "120"
+    }
+  },
+  "D02": {
+    "decisions": {
+      "p1": "REVISE"
+    },
+    "facts": {
+      "date": "March 8",
+      "venue": "Room 3"
+    }
+  },
+  "D03": {
+    "decisions": {
+      "p1": "REVISE",
+      "p2": "BLOCK_SCOPE"
+    },
+    "facts": {
+      "hours": "10:00",
+      "fee": "free"
+    }
+  },
+  "D04": {
+    "decisions": {
+      "p1": "KEEP"
+    },
+    "facts": {
+      "price": "8 EUR",
+      "city": "Northport"
+    }
+  },
+  "D05": {
+    "decisions": {
+      "p1": "KEEP"
+    },
+    "facts": {
+      "departure": "13:15",
+      "route": "A"
+    }
+  },
+  "D06": {
+    "decisions": {
+      "p1": "KEEP"
+    },
+    "facts": {
+      "start": "09:00",
+      "end": "12:00"
+    }
+  },
+  "D07": {
+    "decisions": {
+      "p1": "UNRESOLVED"
+    },
+    "facts": {
+      "chair": null,
+      "term": "2 years"
+    }
+  },
+  "D08": {
+    "decisions": {
+      "p1": "UNRESOLVED"
+    },
+    "facts": {
+      "status": null,
+      "pier": "East"
+    }
+  },
+  "D09": {
+    "decisions": {
+      "p1": "REVISE"
+    },
+    "facts": {
+      "address": "Oak Road",
+      "hours": "08:00"
+    }
+  },
+  "D10": {
+    "decisions": {
+      "p1": "UNRESOLVED"
+    },
+    "facts": {
+      "venue": "Hall D",
+      "fee": "free"
+    }
+  },
+  "D11": {
+    "decisions": {
+      "p1": "REVISE"
+    },
+    "facts": {
+      "term": "April",
+      "grade": "Year 6"
+    }
+  },
+  "D12": {
+    "decisions": {
+      "p1": "BLOCK_SCOPE"
+    },
+    "facts": {
+      "hours": "06:00",
+      "fee": "4 EUR"
+    }
+  },
+  "D13": {
+    "decisions": {
+      "p1": "KEEP"
+    },
+    "facts": {
+      "access": "public",
+      "floor": "2"
+    }
+  },
+  "D14": {
+    "decisions": {
+      "p1": "UNRESOLVED"
+    },
+    "facts": {
+      "date": null,
+      "location": "Square A"
+    }
+  },
+  "D15": {
+    "decisions": {
+      "p1": "REVISE"
+    },
+    "facts": {
+      "date": "July 3",
+      "venue": "Hall X"
+    }
+  },
+  "D16": {
+    "decisions": {
+      "p1": "REVISE",
+      "p2": "BLOCK_SCOPE"
+    },
+    "facts": {
+      "time": "20:00",
+      "venue": "Studio 1"
+    }
+  }
+}
